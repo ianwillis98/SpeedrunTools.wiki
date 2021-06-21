@@ -1,5 +1,3 @@
-## How to Download LiveSplit
-
 Go to the [LiveSplit website](https://livesplit.org/downloads/) and click the top download link:
 
 <img src="https://i.imgur.com/dEA3oXM.png" width="600" height="450">
