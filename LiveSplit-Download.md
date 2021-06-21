@@ -4,7 +4,7 @@ Go to the [LiveSplit website](https://livesplit.org/downloads/) and click the to
 
 <img src="https://i.imgur.com/dEA3oXM.png" width="600" height="450">
 
-Open your download file and click "Extract All":
+Open your downloaded file and click "Extract All":
 
 <img src="https://i.imgur.com/TVLZpNg.png" width="600" height="450">
 
@@ -16,4 +16,8 @@ In your extracted files, find "LiveSplit.exe" and double click it to run LiveSpl
 
 <img src="https://i.imgur.com/fAg7XW2.png" width="600" height="450">
 
-I would recommend pinning LiveSplit to your taskbar or creating a desktop shortcut to make it easier to open in the future.
+After a few moments, it should open a window that looks like this:
+
+<img src="https://i.imgur.com/I2zF3MH.png" width="439" height="268">
+
+I would recommend pinning "LiveSplit.exe" to your taskbar or creating a desktop shortcut to make it easier to open in the future.
