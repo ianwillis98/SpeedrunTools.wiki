@@ -15,3 +15,5 @@ You can extract the files anywhere you want. I created a new folder inside my Do
 In your extracted files, find "LiveSplit.exe" and double click it to run LiveSplit:
 
 <img src="https://i.imgur.com/fAg7XW2.png" width="600" height="450">
+
+I would recommend pinning LiveSplit to your taskbar or creating a desktop shortcut.
